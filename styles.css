@@ -1,0 +1,75 @@
+/* css/styles.css */
+
+/* Selectores simples y compuestos */
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f9fc;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  background-color: #103f7a;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.header .subtitle {
+  margin: 6px 0 0 0;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(16,63,122,0.08);
+  padding: 18px;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+/* Botones por clase y por id (práctica de selectores) */
+button {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(90deg, #3b82f6, #6366f1);
+  color: white;
+  font-weight: 600;
+}
+
+button#runPart2 {
+  background: linear-gradient(90deg, #10b981, #059669);
+}
+
+.output {
+  margin-top: 12px;
+  padding: 12px;
+  background: #f1f5f9;
+  border-radius: 6px;
+  min-height: 48px;
+  white-space: pre-wrap;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.footer {
+  text-align: center;
+  padding: 18px;
+  color: #5b6b7a;
+  font-size: 0.9rem;
+}
